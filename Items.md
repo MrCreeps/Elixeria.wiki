@@ -1,0 +1,25 @@
+Items and Food -
+
+- Bag Full of Credits
+- Totem of Greed
+- Granum Ingot
+- Midas Gold Ingot
+- Cobalt Ingot
+- Magiline Ingot
+- Cristil Ingot
+- Dark Quartz
+- Cobalt Cataylst
+- Dark Powder
+- Blank Elixer
+- Elixer of Fury
+- Elixer of Rage
+- Elixer of Peace
+- Elixer of Calmness
+- Frosted Flesh
+- Frosted Steel Ingot
+- Frost Diamond
+- Goblin Whistle
+- Magic Apple
+- Magical Stew
+- Varellian Salad
+- Frosty Chocolate Heart
