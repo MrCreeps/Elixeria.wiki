@@ -23,3 +23,7 @@ Items and Food -
 - Magical Stew
 - Varellian Salad
 - Frosty Chocolate Heart
+- Fancy Goblet and Filled Variants
+- Runes
+- Gauntlet
+- Forage Brush
