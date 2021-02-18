@@ -27,3 +27,4 @@ Items and Food -
 - Runes
 - Gauntlet
 - Forage Brush
+- Varelberry
