@@ -16,4 +16,5 @@ Blocks -
 - Moondark Blocks
 - Fancy Metal Block
 - Fancy Carved Pumpkin
+- Forage Spot and Variants
 - Lurker Plush
