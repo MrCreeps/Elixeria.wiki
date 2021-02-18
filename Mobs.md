@@ -17,3 +17,4 @@ Hostile, Peaceful, and Neutral Mobs and Bosses
 - Luvli
 - Seeker
 - Lurker
+- Developer (Me)
