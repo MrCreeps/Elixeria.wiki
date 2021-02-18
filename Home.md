@@ -4,6 +4,9 @@ This is a mod I made :P
 Elixeria adds new blocks, mobs, items, bosses, dimensions, ores, tools, weapons, and SO MUCH MORE!
 
 Hope you Enjoy :D
+
+-------------------------------------------------------------------------------------------
+
 [Blocks Page](https://github.com/MrCreeps/Elixeria/wiki/Blocks)
 
 [Items Page](https://github.com/MrCreeps/Elixeria/wiki/Items)
